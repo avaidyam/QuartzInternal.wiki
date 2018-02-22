@@ -1,4 +1,4 @@
-# CA::Render
+* CA::Render
 * CA::Render::Interpolator
 * CA::Render::Image
 * CA::Render::Texture
@@ -68,7 +68,8 @@
 * CA::Render::LayerHost
 * CA::RenderCG::Context
 
-# CA::CG
+
+* CA::CG
 * CA::CG::DeviceColor
 * CA::CG::Queue
 * CA::CG::TransparencyLayer
@@ -129,11 +130,11 @@
 * CA::OGL::CacheNode
 * CA::OGL::TransitionNode
 
-# CA::WindowServer
+* CA::WindowServer
 * CA::WindowServer::Surface
 * CA::WindowServer::IOSurface
 
-# CA
+* CA
 * CA::Transaction
 * CA::ScanConverter
 * CA::Mat4Impl
@@ -151,4 +152,4 @@
 * CA::Layer
 * CA::Shape
 
-# CAML
+* CAML
